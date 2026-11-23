@@ -1,5 +1,5 @@
 Package: smoothclust
-Version: 1.9.6
+Version: 1.10.0
 Title: smoothclust
 Description: Tools for spatial domain analysis in spatial transcriptomics data.
     Includes spatial smoothing of gene expression profiles for downstream
